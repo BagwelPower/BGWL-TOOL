@@ -25,9 +25,9 @@ Terminali açın ve aşağıdaki komutları çalıştırın:
 
 ```bash
 pkg install git
-git clone https://github.com/BagwelPower/ALHacking
-cd ALHacking
-bash alhack.sh
+git clone  https://github.com/BagwelPower/BGWL-TOOL.git
+cd BGWL-TOOL
+bash alhacking.sh
 ```
 
 ## Uyarı
